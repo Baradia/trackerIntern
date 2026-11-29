@@ -53,6 +53,7 @@ companies:
     wd: wd1
     site: External_Rockwell_Automation
     tier: ontario
+    local_only: true
 
   - name: Miovision
     ats: ashby
@@ -81,6 +82,7 @@ companies:
     wd: wd3
     site: Honda_Canada
     tier: ontario
+    local_only: true
 
   - name: Dana Incorporated
     ats: successfactors
@@ -97,6 +99,7 @@ companies:
     host: careers.tranetechnologies.com
     path: global/en
     tier: ontario
+    local_only: true
 
   # TODO embedded widget on corporate.nestle.ca
   - name: Nestle Canada
@@ -229,6 +232,7 @@ companies:
     wd: wd3
     site: BrucePower
     tier: ontario_defence
+    local_only: true
 
   - name: AtkinsRealis
     ats: workday
